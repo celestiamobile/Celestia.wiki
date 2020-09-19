@@ -1,4 +1,4 @@
-Mobile Celestia support almost everything desktop Celestia can do, and it includes add-ons. You can use add-ons in Celestia in two ways
+Mobile Celestia support almost everything desktop Celestia can do, and it includes add-ons. You can use add-ons in Celestia in two ways.
 
 ## Use the default add-on folder
 
