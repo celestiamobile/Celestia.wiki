@@ -13,4 +13,4 @@ On iOS devices, the folder is in the file sharing folder of the app. To view the
 
 There should be a CelestiaResources folder which contains extras (for add-ons) and scripts (additional scripts).
 
-On Android devices, the folder is in the external folder of the app.
+On Android devices, the folder is in the external folder of the app. It should be Android/data/space.celestia.mobilecelestia/files/CelestiaResources.
