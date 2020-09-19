@@ -11,7 +11,7 @@ On iOS devices, the folder is in the file sharing folder of the app. To view the
 4. Click on On My iPhone on the list
 5. Find Celestia and click on it
 
-There should be a CelestiaResources folder which contains extras (for add-ons) and scripts (additional scripts).
+There should be a CelestiaResources folder which contains extras (for add-ons) and scripts (additional scripts). The scripts will show up in Favorites -> Scripts.
 
 On Android devices, the folder is in the external folder of the app. It should be Android/data/space.celestia.mobilecelestia/files/CelestiaResources.
 
