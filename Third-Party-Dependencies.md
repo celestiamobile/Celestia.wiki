@@ -13,7 +13,7 @@ theora
 ## Android dependencies
 AppCenter
 Retrofit
-RxPermission
+RxPermissions
 
 ## iOS dependencies
 AppCenter
