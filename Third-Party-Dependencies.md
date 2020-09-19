@@ -11,7 +11,9 @@ lua
 theora
 
 ## Android dependencies
-AppCenter Retrofit, RxPermission
+AppCenter
+Retrofit
+RxPermission
 
 ## iOS dependencies
 AppCenter
