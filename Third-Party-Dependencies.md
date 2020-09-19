@@ -12,7 +12,10 @@ theora
 
 ## Android dependencies
 AppCenter
+gson
 Retrofit
+RxAndroid
+RxJava
 RxPermissions
 
 ## iOS dependencies
