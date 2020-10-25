@@ -16,7 +16,6 @@ gson
 Retrofit
 RxAndroid
 RxJava
-RxPermissions
 
 ## iOS dependencies
 AppCenter
