@@ -13,6 +13,7 @@ theora
 ## Android dependencies
 [AppCenter](https://appcenter.ms)
 [Gson](https://github.com/google/gson.git)
+[JSON](https://github.com/nlohmann/json.git)
 [Retrofit](https://github.com/square/retrofit.git)
 [RxAndroid](https://github.com/ReactiveX/RxAndroid.git)
 [RxJava](https://github.com/ReactiveX/RxJava.git)
