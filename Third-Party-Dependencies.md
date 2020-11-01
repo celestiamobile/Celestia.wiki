@@ -11,14 +11,20 @@ lua
 theora
 
 ## Android dependencies
-AppCenter
-gson
-Retrofit
-RxAndroid
-RxJava
+[AppCenter](https://appcenter.ms)
+[gson](https://github.com/google/gson.git)
+[Retrofit](https://github.com/square/retrofit.git)
+[RxAndroid](https://github.com/ReactiveX/RxAndroid.git)
+[RxJava](https://github.com/ReactiveX/RxJava.git)
+### Added in 1.1
+[Zip4j](https://github.com/srikanth-lingala/zip4j.git)
+[Glide](https://github.com/bumptech/glide.git)
 
 ## iOS dependencies
-AppCenter
+[AppCenter](https://appcenter.ms)
+### Added in 1.1
+[Zip](https://github.com/marmelroy/Zip.git)
+[SDWebImage](https://github.com/SDWebImage/SDWebImage.git)
 
 ## macOS dependencies
-AppCenter
+[AppCenter](https://appcenter.ms)
