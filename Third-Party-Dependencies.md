@@ -26,6 +26,7 @@ theora
 ### Added in 1.1
 [Zip](https://github.com/marmelroy/Zip.git)
 [SDWebImage](https://github.com/SDWebImage/SDWebImage.git)
+[MetalANGLE (Catalyst only)](https://github.com/kakashidinho/metalangle)
 
 ## macOS dependencies
 [AppCenter](https://appcenter.ms)
