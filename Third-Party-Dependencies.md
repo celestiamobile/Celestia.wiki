@@ -5,10 +5,8 @@ freetype2
 gettext
 libepoxy
 libjpeg
-libogg
 libpng
 lua
-theora
 
 ## Android dependencies
 [AppCenter](https://appcenter.ms)
