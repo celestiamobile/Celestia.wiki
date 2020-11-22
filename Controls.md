@@ -1,7 +1,19 @@
-# Celestia Mouse, Keyboard and Joystick Controls
+# Celestia Touch, Mouse, Keyboard and Joystick Controls
+
+## Touch
+
+Mobile Celestia supports touches, it has two modes on the sidebar where you can toggle between.
+
+| Mode | Behavior |
+|-|-|
+| Camera Mode | Drag to orient camera |
+|| Pinch to change field of view (FOV) |
+| Object Mode | Drag to orbit selected object |
+|| Pinch to adjust distance to selection |
 
 ## Mouse
-| Action | Result |
+
+| Action | Behavior |
 |-|-|
 | Left Drag | Orient camera |
 | Right drag | Orbit selected object [Shift+Arrow keys] |
@@ -16,13 +28,11 @@
 | Left Double Click (on object) | Select and Center object |
 | Right Click | Bring up context menu |
 
-
-
 ## Keyboard
 
 ### Navigation
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
 | 1 - 9 | Select planet around the nearest star |
 | 0 (zero) | Select parent star of current planet or system |
@@ -41,11 +51,11 @@
 | End | Move further away from object |
 | * | Look back |
 | Backspace | Select parent of current object or clear the selection |
-| Esc | Cancel motion or script
+| Esc | Cancel motion or script |
 
 ### Time Control
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
 | Spacebar | Pause/Resume the flow of time and scripts (toggle) |
 | J | Reverse/Forward time (toggle) |
@@ -56,29 +66,28 @@
 | Shift+K | Change time rate: 2x slower |
 | ! | Set time to current system date and time |
 | ? | Display light-travel delay between observer / selected object |
-| - (hyphen) | Subtract light-travel delay from current simulation time
-
+| - (hyphen) | Subtract light-travel delay from current simulation time |
 
 ### Labels (on/off Toggles)
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
-E | Galaxies
-Shift+E | Globulars
-B | Stars
-P | Planets
-Shift+P | Dwarf Planets
-M | Moons
-Shift+M | Minor Moons
-W | Asteroids
-Shift+W | Comets
-N | Spacecraft
-= | Constellations
-& | Locations
+| E | Galaxies |
+| Shift+E | Globulars |
+| B | Stars |
+| P | Planets |
+| Shift+P | Dwarf Planets |
+| M | Moons |
+| Shift+M | Minor Moons |
+| W | Asteroids |
+| Shift+W | Comets |
+| N | Spacecraft |
+| = | Constellations |
+| & | Locations |
 
 ### Render/Display (on/off Toggles)
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
 | U | Galaxies |
 | Shift+U | Globulars |
@@ -92,12 +101,12 @@ N | Spacecraft
 | / | Constellation diagrams |
 | ; | Earth-based equatorial coordinate sphere |
 | Ctrl+K | Markers (placed on objects) |
-| O | Orbits (toggle ALL selected orbits)
+| O | Orbits (toggle ALL selected orbits) |
 
 
 ### Render Options
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
 | { | Decrease Ambient Light |
 | } | Increase Ambient Light |
@@ -116,32 +125,32 @@ N | Spacecraft
 | % | Star color table toggle |
 | Ctrl+S | Cycle the Star Style (points / fuzzy discs / scaled discs) |
 | V | Cycle the Info text verbosity (None / Terse / Verbose) |
-| Ctrl+W | Toggle Wireframe mode
+| Ctrl+W | Toggle Wireframe mode |
 
 
 ### Multiview Options
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
 Ctrl+U | Split view horizontally
 Ctrl+R | Split view vertically
 Tab | Cycle through all active views
 Del | Delete active view
-Ctrl+D | Delete all views except active one (reset to Single view)
+Ctrl+D | Delete all views except active one (reset to Single view) |
 
 
 ### Navigation via Arrow Keys
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
 | Up/Down Arrow | Pitch down/up |
 | Left/Right Arrow | Roll left/right |
 | Shift+Left/Right Arrow | Orbit object: right/left |
-| Shift+Up/Down Arrow | Orbit object: down/up
+| Shift+Up/Down Arrow | Orbit object: down/up |
 
 ### Navigation via number Pad Keys (with NumLock active)
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
 | 8 | Pitch down [Down arrow] |
 | 2 | Pitch up [Up arrow] |
@@ -149,11 +158,11 @@ Ctrl+D | Delete all views except active one (reset to Single view)
 | 9 | Roll right [Right arrow] |
 | 5 | Stop rotation |
 | 4 | Yaw left |
-| 6 | Yaw right
+| 6 | Yaw right |
 
 ### Motion (Spaceflight)
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
 | Z | Decrease velocity |
 | A | Increase velocity |
@@ -166,11 +175,11 @@ Ctrl+D | Delete all views except active one (reset to Single view)
 | F6 | Set velocity to 1 AU/second |
 | F7 | Set velocity to 1 light year/second |
 | F1 | Stop motion |
-| S | Stop motion
+| S | Stop motion |
 
 ### Other Functions
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
 | Ctrl+C | Copy location URL to clipboard (Cel:// URL) |
 | Ctrl+Insert | Copy location URL to clipboard (Cel:// URL) |
@@ -183,12 +192,12 @@ Ctrl+D | Delete all views except active one (reset to Single view)
 | Ctrl+O | Display "Select Object" dialog box |
 | @ | Edit Mode toggle (to assist in the placement of objects) |
 | D | Run demo script (/celestia/demo.cel) |
-| Enter | Toggle Name entry Mode (use Tab / Shift+Tab to highlight an item, Esc to exit)
+| Enter | Toggle Name entry Mode (use Tab / Shift+Tab to highlight an item, Esc to exit) |
 
 
 ## Joystick
 
-| Action | Result |
+| Action | Behavior |
 |-|-|
 | F8 | Toggle Joystick control |
 | X axis | Yaw Left/Right |
@@ -196,4 +205,13 @@ Ctrl+D | Delete all views except active one (reset to Single view)
 | L trigger | Roll Left |
 | R trigger | Roll Right |
 | Button 1 | Move slower |
-| Button 2 | Move faster
+| Button 2 | Move faster |
+
+## Compatibility
+
+Mobile Celestia also supports mouse/keyboard controls when a mouse/keyboard is attached to the device. After switching to `Camera Mode`, the mouse/keyboard behaviors are very similar to the desktop behaviors.
+
+| Platform | Issue | Fix |
+|-|-|-|
+| Android | Right click does not bring up context menu | Long press on the screen instead |
+| Android/Chrome OS | Right mouse drag does not work | Simulate it by holding ALT key and use left mouse button |
