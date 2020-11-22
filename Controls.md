@@ -215,3 +215,4 @@ Mobile Celestia also supports mouse/keyboard controls when a mouse/keyboard is a
 |-|-|-|
 | Android | Right click does not bring up context menu | Long press on the screen instead |
 | Android/Chrome OS | Right mouse drag does not work | Simulate it by holding ALT key and use left mouse button |
+| Android/Chrome OS | Keyboard does not work sometimes | Try to press enter key a few times when it happens |
