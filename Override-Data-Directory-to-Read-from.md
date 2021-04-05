@@ -25,3 +25,4 @@ Then...
 4. File explorer should be opened, copy the Override directory into it
 5. Close Celestia and rerun
 
+If the configuration and data files are correctly set up, you should be able to see Celestia loading your files.
