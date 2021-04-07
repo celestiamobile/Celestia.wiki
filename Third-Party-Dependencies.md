@@ -26,3 +26,8 @@ lua
 
 ## macOS dependencies
 [AppCenter](https://appcenter.ms)
+
+## Windows dependencies
+[AppCenter](https://appcenter.ms)
+[Json.NET](https://www.newtonsoft.com/json)
+[WinUI](https://microsoft.github.io/microsoft-ui-xaml/)
