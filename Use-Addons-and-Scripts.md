@@ -1,19 +1,41 @@
-Mobile Celestia support almost everything desktop Celestia can do, and it includes add-ons. You can use add-ons in Celestia in two ways.
+Celestia has support for add-ons on all platforms.
 
 ## Use the default add-on folder (recommended)
 
-Celestia reads a specific folders outside the application bundle (which is not modifiable) for add-ons.
+Celestia reads a specific folders for add-on and extra scripts. On the following platforms, they are named `CelestiaResources` and it contains and `extras` (add-ons) folder and a `scripts` (additional scripts) folder.
 
-On iOS devices, the folder is in the file sharing folder of the app. To view the contents of it.
+### iOS
+The folder is in the shared folder of the app. To view the contents of it.
 1. Run Celestia at least once
 2. Open Files app
 3. Go to Browse tab
 4. Click on On My iPhone on the list
 5. Find Celestia and click on it
 
-There should be a CelestiaResources folder which contains extras (for add-ons) and scripts (additional scripts). The scripts will show up in Favorites -> Scripts.
+There should be a CelestiaResources folder in it.
 
-On Android devices, the folder is in the external folder of the app. It should be Android/data/space.celestia.mobilecelestia/files/CelestiaResources.
+### Android
+The folder is in the external folder of the app. It should be Android/data/space.celestia.mobilecelestia/files/CelestiaResources
+
+### Mac (Catalyst)
+The folder is in /Users/YOUR USER NAME HERE/Library/Containers/space.celestia.MobileCelestia/Data/Documents/CelestiaResources
+
+Replace `YOUR USER NAME HERE` with your correct username.
+
+### Mac (Legacy)
+The folder is in /Users/YOUR USER NAME HERE/Library/Containers/space.celestia.Celestia/Data/Documents/CelestiaResources
+
+Replace `YOUR USER NAME HERE` with your correct username.
+
+### Windows (UWP)
+1. Launch Celestia
+2. File -> Open Custom Folder
+
+The CelestiaResources folder should be there.
+
+### Windows (Legacy)
+
+There is a `extras` folder and `scripts` folder in the installation folder of Celestia. By default the installation folder is either C:\Program Files (x86)\Celestia or C:\Program Files\Celestia
 
 ## Supply a directory for data to read
 
