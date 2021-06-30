@@ -33,3 +33,4 @@ lua
 [AppCenter](https://appcenter.ms)
 [Json.NET](https://www.newtonsoft.com/json)
 [WinUI](https://microsoft.github.io/microsoft-ui-xaml/)
+[Windows Community Toolkit](https://github.com/windows-toolkit/WindowsCommunityToolkit)
