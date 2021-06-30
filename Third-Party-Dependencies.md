@@ -17,7 +17,7 @@ lua
 [Zip4j](https://github.com/srikanth-lingala/zip4j.git)
 [Glide](https://github.com/bumptech/glide.git)
 ### Added in 1.3.4
-[Jsoup](https://jsoup.org)
+[jsoup](https://jsoup.org)
 
 ## iOS dependencies
 [AppCenter](https://appcenter.ms)
@@ -30,6 +30,7 @@ lua
 [AppCenter](https://appcenter.ms)
 
 ## Windows dependencies
+[ANGLE](https://github.com/google/angle)
 [AppCenter](https://appcenter.ms)
 [Json.NET](https://www.newtonsoft.com/json)
 [WinUI](https://microsoft.github.io/microsoft-ui-xaml/)
