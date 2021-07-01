@@ -17,13 +17,13 @@ git submodule update --init
 ### Compile and run
 Open AndroidCelestia folder in Android Studio and run it as you would for any other Android applications.
 
-## iOS
+## iOS / Mac Catalyst
 
 ### Fetch code
 Clone the following repos with git in the same folder.
 1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
 2. https://github.com/levinli303/CelestiaCore (Celestia shim framework for iOS/macOS)
-2. https://github.com/levinli303/MobileCelestia (iOS frontend code)
+2. https://github.com/levinli303/MobileCelestia (iOS/Mac Catalyst frontend code)
 
 Fetch submodules in Celestia and CelestiaCore
 ```
@@ -33,14 +33,8 @@ cd ../CelestiaCore
 git submodule update --init
 ```
 
-Create soft link for third party dependency
-```
-cd CelestiaCore
-rm -rf thirdparty &&  ln -s libs/dependency/ios thirdparty
-```
-
 ### Compile and run
-Open MobileCelestia.xcodeproj in MobileCelestia folder with Xcode and run it as you would for any other iOS applications.
+Open MobileCelestia.xcworkspace in MobileCelestia folder with Xcode and run it as you would for any other iOS/Mac Catalyst applications.
 
 ## macOS
 
@@ -58,11 +52,39 @@ cd ../CelestiaCore
 git submodule update --init
 ```
 
-Create soft link for third party dependency
+### Compile and run
+Open CelestiaApp.xcworkspace in CelestiaApp folder with Xcode and run it as you would for any other macOS applications.
+
+## Windows
+
+### Fetch code
+Clone the following repos with git in the same folder.
+1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
+2. https://github.com/levinli303/CelestiaUWP (Windows frontend code)
+
+Fetch submodules in Celestia
 ```
-cd CelestiaCore
-rm -rf thirdparty &&  ln -s libs/dependency/mac thirdparty
+cd Celestia
+git submodule update --init
+```
+
+### Install dependencies
+```
+vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext lua fmt libepoxy eigen3 freetype cspice
+```
+TRIPLET can be x86-uwp, x64-uwp, arm-uwp, or arm64-uwp.
+
+You might need to install from a custom vcpkg: https://github.com/levinli303/vcpkg
+
+
+### Prepare resources
+
+Run these commands from the parent directory of the cloned repositories to ensure resources are generated properly.
+
+```
+call CelestiaUWP\CelestiaUWP\copy_general_data.bat CelestiaUWP\CelestiaUWP\ CelestiaUWP\CelestiaUWP\Resources
+call CelestiaUWP\CelestiaUWP\convert_po.bat CelestiaUWP\CelestiaUWP\ CelestiaUWP\CelestiaUWP\Resources
 ```
 
 ### Compile and run
-Open CelestiaApp.xcodeproj in CelestiaApp folder with Xcode and run it as you would for any other macOS applications.
+Open CelestiaUWP.sln in CelestiaUWP folder with Visual Studio and run it as you would for any other UWP applications.
