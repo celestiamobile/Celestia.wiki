@@ -1,5 +1,15 @@
 Celestia has support for add-ons on all platforms.
 
+You can find add-on in various places on the Internet
+
+[Add-on Releases on Celestia Forum](https://celestia.space/forum/viewforum.php?f=23)
+
+[Celestia Discord Server](https://discord.com/invite/WEWDcJh)
+
+[The Celestia Motherlode](https://www.celestiamotherlode.net)
+
+[Add-ons on celestia.mobi](https://celestia.mobi/resources/)
+
 ## Use the default add-on folder (recommended)
 
 Celestia reads a specific folders for add-on and extra scripts. On the following platforms, they are named `CelestiaResources` and it contains and `extras` (add-ons) folder and a `scripts` (additional scripts) folder.
