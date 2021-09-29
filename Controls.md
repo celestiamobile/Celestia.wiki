@@ -1,4 +1,4 @@
-# Celestia Touch, Mouse, Keyboard and Joystick Controls
+# Celestia Touch, Mouse, Keyboard and Gamepad/Joystick Controls
 
 ## Touch
 
@@ -195,17 +195,17 @@ Ctrl+D | Delete all views except active one (reset to Single view) |
 | Enter | Toggle Name entry Mode (use Tab / Shift+Tab to highlight an item, Esc to exit) |
 
 
-## Joystick
+## Gamepad/Joystick
 
 | Action | Behavior |
 |-|-|
-| F8 | Toggle Joystick control |
+| F8 (Win32 Only) | Toggle Joystick control |
 | X axis | Yaw Left/Right |
 | Y axis | Pitch Up/Down |
 | L trigger | Roll Left |
 | R trigger | Roll Right |
-| Button 1 | Move slower |
-| Button 2 | Move faster |
+| Button 1 (A on Xbox, X on PS4) | Move slower |
+| Button 2 (X on Xbox, Square on PS4) | Move faster |
 
 ## Compatibility
 
