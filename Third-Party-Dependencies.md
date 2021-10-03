@@ -18,6 +18,8 @@ lua
 [Glide](https://github.com/bumptech/glide.git)
 ### Added in 1.3.4
 [jsoup](https://jsoup.org)
+### Added in 1.4.3
+[Android Games Development Kit](https://developer.android.com/games/agdk/download)
 
 ## iOS dependencies
 [AppCenter](https://appcenter.ms)
