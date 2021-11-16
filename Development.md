@@ -33,6 +33,12 @@ cd ../CelestiaCore
 git submodule update --init
 ```
 
+If you are building for Mac Catalyst, please cherry-pick the ANGLE compatibility commit
+```
+cd Celestia
+git cherry-pick origin/angle
+```
+
 ### Compile and run
 Open MobileCelestia.xcworkspace in MobileCelestia folder with Xcode and run it as you would for any other iOS/Mac Catalyst applications.
 
@@ -62,10 +68,11 @@ Clone the following repos with git in the same folder.
 1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
 2. https://github.com/levinli303/CelestiaUWP (Windows frontend code)
 
-Fetch submodules in Celestia
+Fetch submodules in Celestia and cherry-pick the ANGLE compatibility commit
 ```
 cd Celestia
 git submodule update --init
+git cherry-pick origin/angle
 ```
 
 ### Install dependencies
