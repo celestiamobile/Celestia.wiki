@@ -4,7 +4,7 @@ Celestia is open source on all platforms. You can get the code, make modificatio
 ### Fetch code
 Clone the following repos with git in the same folder.
 1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
-2. https://github.com/levinli303/CelestiaContent (Data)
+2. https://github.com/CelestiaProject/CelestiaContent (Data)
 3. https://github.com/levinli303/AndroidCelestia (Android frontend code)
 
 Fetch submodules in AndroidCelestia
@@ -22,7 +22,7 @@ Open AndroidCelestia folder in Android Studio and run it as you would for any ot
 Clone the following repos with git in the same folder.
 1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
 2. https://github.com/levinli303/CelestiaCore (Celestia shim framework for iOS/macOS)
-3. https://github.com/levinli303/CelestiaContent (Data)
+3. https://github.com/CelestiaProject/CelestiaContent (Data)
 4. https://github.com/levinli303/MobileCelestia (iOS/Mac Catalyst frontend code)
 
 Fetch submodules in CelestiaCore
@@ -46,7 +46,7 @@ Open MobileCelestia.xcworkspace in MobileCelestia folder with Xcode and run it a
 Clone the following repos with git in the same folder.
 1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
 2. https://github.com/levinli303/CelestiaCore (Celestia shim framework for iOS/macOS)
-3. https://github.com/levinli303/CelestiaContent (Data)
+3. https://github.com/CelestiaProject/CelestiaContent (Data)
 4. https://github.com/levinli303/CelestiaApp (macOS frontend code)
 
 Fetch submodules in Celestia and CelestiaCore
@@ -63,7 +63,7 @@ Open CelestiaApp.xcworkspace in CelestiaApp folder with Xcode and run it as you 
 ### Fetch code
 Clone the following repos with git in the same folder.
 1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
-2. https://github.com/levinli303/CelestiaContent (Data)
+2. https://github.com/CelestiaProject/CelestiaContent (Data)
 3. https://github.com/levinli303/CelestiaUWP (Windows frontend code)
 
 Cherry-pick the ANGLE compatibility commit
