@@ -10,6 +10,14 @@ You can find add-on in various places on the Internet
 
 [Add-ons on celestia.mobi](https://celestia.mobi/resources/)
 
+## Install Celestia
+
+[celestia.mobi](https://celestia.mobi)
+
+If you come from a shared link and the version of Celestia you installed supports opening add-ons in itself, please click `Open in Celestia` in the webpage.
+
+If you are manually downloading add-ons or the version of Celestia does not support opening add-ons in itself, please read on.
+
 ## Use the default add-on folder (recommended)
 
 Celestia reads a specific folders for add-on and extra scripts. On the following platforms, they are named `CelestiaResources` and it contains and `extras` (add-ons) folder and a `scripts` (additional scripts) folder.
