@@ -2,7 +2,7 @@ Celestia has support for add-ons on all platforms.
 
 You can find add-on in various places on the Internet
 
-[Add-ons on celestia.mobi](https://celestia.mobi/resources/) **Recommended**
+**Recommended** [Add-ons on celestia.mobi](https://celestia.mobi/resources/)
 
 [Add-on Releases on Celestia Forum](https://celestia.space/forum/viewforum.php?f=23)
 
