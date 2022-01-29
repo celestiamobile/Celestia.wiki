@@ -8,7 +8,7 @@ For all platforms, we need to first download a copy of the data directory of the
 Then...
 
 ## Android/iOS/macOS(Catalyst)
-3. Copy the directory to the device, for iOS it can be in an arbitrary directory, for Android it has to be under Android/data/space.celestia.mobilecelestia/files
+3. Copy the directory to the device, for iOS it can be in an arbitrary directory, for Android it has to be under Android/data/space.celestia.mobilecelestia/files or Android/media/space.celestia.mobilecelestia
 4. Run Celestia, go to Settings -> Data Location
 5. Choose Data Directory location (CelestiaResources directory) and Config File location (celestia.cfg)
 6. Close Celestia and rerun
