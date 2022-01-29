@@ -35,6 +35,8 @@ There should be a CelestiaResources folder in it.
 ### Android
 The folder is in the external folder of the app. It should be Android/data/space.celestia.mobilecelestia/files/CelestiaResources
 
+On Android 11+, you might not be able to see the folder above, instead you can head over Android/media/space.celestia.mobilecelestia, and create CelestiaResources/extras CelestiaResources/scripts by yourself.
+
 ### Mac (Catalyst)
 The folder is in /Users/YOUR USER NAME HERE/Library/Containers/space.celestia.MobileCelestia/Data/Documents/CelestiaResources
 
