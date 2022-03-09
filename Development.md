@@ -1,6 +1,9 @@
 Celestia is open source on all platforms. You can get the code, make modification and run it all by yourself!
 
 ## Android
+
+Only tested on Mac, should also work on Linux. Not working on Windows!
+
 ### Fetch code
 Clone the following repos with git in the same folder.
 1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
@@ -12,6 +15,11 @@ Fetch submodules in AndroidCelestia
 ```
 cd AndroidCelestia
 git submodule update --init
+```
+
+### Install dependencies (If you are building on a Mac)
+```
+brew install gettext
 ```
 
 ### Compile and run
@@ -39,6 +47,11 @@ cd Celestia
 git cherry-pick origin/angle
 ```
 
+### Install dependencies
+```
+brew install gettext
+```
+
 ### Compile and run
 Open MobileCelestia.xcworkspace in MobileCelestia folder with Xcode and run it as you would for any other iOS/Mac Catalyst applications.
 
@@ -56,6 +69,11 @@ Fetch submodules in Celestia and CelestiaCore
 ```
 cd CelestiaCore
 git submodule update --init
+```
+
+### Install dependencies
+```
+brew install gettext
 ```
 
 ### Compile and run
