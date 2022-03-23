@@ -2,7 +2,7 @@ Celestia for Android/iOS/macOS/Windows(UWP) supports full customization too. You
 
 For all platforms, we need to first download a copy of the data directory of the Celestia release.
 
-1. Download the original copy of the data directory with the app version https://github.com/levinli303/Celestia/releases
+1. Download the original copy of the data directory with the app version [here](https://github.com/levinli303/Celestia/releases)
 2. Make modification to the directory, and celestia.cfg file
 
 Then...
