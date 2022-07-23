@@ -108,8 +108,8 @@ You might need to install from a custom vcpkg: https://github.com/levinli303/vcp
 Run these commands from the parent directory of the cloned repositories to ensure resources are generated properly.
 
 ```
-call CelestiaUWP\CelestiaUWP\copy_general_data.bat CelestiaUWP\CelestiaUWP\ CelestiaUWP\CelestiaUWP\Resources
-call CelestiaUWP\CelestiaUWP\convert_po.bat CelestiaUWP\CelestiaUWP\ CelestiaUWP\CelestiaUWP\Resources
+call CelestiaUWP\CelestiaUWP\copy_general_data.bat %cd%\CelestiaUWP\CelestiaUWP\ %cd%\CelestiaUWP\CelestiaUWP\Resources
+call CelestiaUWP\CelestiaUWP\convert_po.bat %cd%\CelestiaUWP\CelestiaUWP\ %cd%\CelestiaUWP\CelestiaUWP\Resources
 ```
 
 ### Compile and run
