@@ -15,7 +15,7 @@ lua
 [Retrofit](https://github.com/square/retrofit.git)
 ### Added in 1.1
 [Zip4j](https://github.com/srikanth-lingala/zip4j.git)
-[Glide](https://github.com/bumptech/glide.git)
+~[Glide](https://github.com/bumptech/glide.git)~
 ### Added in 1.3.4
 [jsoup](https://jsoup.org)
 ### Added in 1.4.3
@@ -26,7 +26,7 @@ lua
 ### Added in 1.1
 ~[Zip](https://github.com/marmelroy/Zip.git)~
 [SDWebImage](https://github.com/SDWebImage/SDWebImage.git)
-[MetalANGLE (Catalyst only)](https://github.com/kakashidinho/metalangle)
+~[MetalANGLE (Catalyst only)](https://github.com/kakashidinho/metalangle)~
 ### Added in 1.4.3
 [ZIPFoundation](https://github.com/weichsel/ZIPFoundation)
 
