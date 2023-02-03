@@ -25,7 +25,7 @@ lua
 [AppCenter](https://appcenter.ms)
 ### Added in 1.1
 ~[Zip](https://github.com/marmelroy/Zip.git)~
-[SDWebImage](https://github.com/SDWebImage/SDWebImage.git)
+~[SDWebImage](https://github.com/SDWebImage/SDWebImage.git)~
 ~[MetalANGLE (Catalyst only)](https://github.com/kakashidinho/metalangle)~
 ### Added in 1.4.3
 [ZIPFoundation](https://github.com/weichsel/ZIPFoundation)
