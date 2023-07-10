@@ -1,1 +1,1 @@
-See [here](https://celestia.mobi/download).
+See [here](https://celestia.mobi/download)
