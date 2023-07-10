@@ -100,9 +100,6 @@ vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext lua fmt l
 ```
 TRIPLET can be x86-uwp, x64-uwp, arm-uwp, or arm64-uwp.
 
-You might need to install from a custom vcpkg: https://github.com/levinli303/vcpkg
-
-
 ### Prepare resources
 
 Run these commands from the parent directory of the cloned repositories to ensure resources are generated properly.
