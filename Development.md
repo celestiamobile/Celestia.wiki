@@ -6,10 +6,10 @@ Only tested on Mac, should also work on Linux. Not working on Windows!
 
 ### Fetch code
 Clone the following repos with git in the same folder.
-1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
+1. https://github.com/celestiamobile/Celestia (Official Celestia repository with additional localization)
 2. https://github.com/CelestiaProject/CelestiaContent (Data)
-3. https://github.com/levinli303/AndroidCelestia (Android frontend code)
-4. https://github.com/levinli303/CelestiaLocalization (Localization)
+3. https://github.com/celestiamobile/AndroidCelestia (Android frontend code)
+4. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
 Fetch submodules in AndroidCelestia
 ```
@@ -29,11 +29,11 @@ Open AndroidCelestia folder in Android Studio and run it as you would for any ot
 
 ### Fetch code
 Clone the following repos with git in the same folder.
-1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
-2. https://github.com/levinli303/CelestiaCore (Celestia shim framework for iOS/macOS)
+1. https://github.com/celestiamobile/Celestia (Official Celestia repository with additional localization)
+2. https://github.com/celestiamobile/CelestiaCore (Celestia shim framework for iOS/macOS)
 3. https://github.com/CelestiaProject/CelestiaContent (Data)
-4. https://github.com/levinli303/MobileCelestia (iOS/Mac Catalyst frontend code)
-5. https://github.com/levinli303/CelestiaLocalization (Localization)
+4. https://github.com/celestiamobile/MobileCelestia (iOS/Mac Catalyst frontend code)
+5. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
 Fetch submodules in CelestiaCore
 ```
@@ -59,11 +59,11 @@ Open MobileCelestia.xcworkspace in MobileCelestia folder with Xcode and run it a
 
 ### Fetch code
 Clone the following repos with git in the same folder.
-1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
-2. https://github.com/levinli303/CelestiaCore (Celestia shim framework for iOS/macOS)
+1. https://github.com/celestiamobile/Celestia (Official Celestia repository with additional localization)
+2. https://github.com/celestiamobile/CelestiaCore (Celestia shim framework for iOS/macOS)
 3. https://github.com/CelestiaProject/CelestiaContent (Data)
-4. https://github.com/levinli303/CelestiaApp (macOS frontend code)
-5. https://github.com/levinli303/CelestiaLocalization (Localization)
+4. https://github.com/celestiamobile/CelestiaApp (macOS frontend code)
+5. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
 Fetch submodules in Celestia and CelestiaCore
 ```
@@ -83,10 +83,10 @@ Open CelestiaApp.xcworkspace in CelestiaApp folder with Xcode and run it as you 
 
 ### Fetch code
 Clone the following repos with git in the same folder.
-1. https://github.com/levinli303/Celestia (Official Celestia repository with additional localization)
+1. https://github.com/celestiamobile/Celestia (Official Celestia repository with additional localization)
 2. https://github.com/CelestiaProject/CelestiaContent (Data)
-3. https://github.com/levinli303/CelestiaUWP (Windows frontend code)
-4. https://github.com/levinli303/CelestiaLocalization (Localization)
+3. https://github.com/celestiamobile/CelestiaUWP (Windows frontend code)
+4. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
 Cherry-pick the ANGLE compatibility commit
 ```
