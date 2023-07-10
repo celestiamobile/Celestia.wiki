@@ -1,0 +1,1 @@
+This (WIP) page lists all the built-in methods that Celestia uses.
