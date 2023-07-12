@@ -51,6 +51,8 @@ Open MobileCelestia.xcworkspace in MobileCelestia folder with Xcode and run it a
 
 ## macOS
 
+macOS (AppKit) frontend is no longer supported. Please try to build for Mac Catalyst. See iOS / Mac Catalyst.
+
 ### Fetch code
 Clone the following repos with git in the same folder.
 1. https://github.com/celestiamobile/Celestia (Official Celestia repository with additional localization)
