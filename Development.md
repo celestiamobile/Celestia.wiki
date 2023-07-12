@@ -2,7 +2,7 @@ Celestia is open source on all platforms. You can get the code, make modificatio
 
 ## Android
 
-Only tested on Mac, should also work on Linux. Not working on Windows!
+Only tested on Mac and Linux. Not working on Windows!
 
 ### Fetch code
 Clone the following repos with git in the same folder.
