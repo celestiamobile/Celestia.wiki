@@ -41,12 +41,6 @@ cd CelestiaCore
 git submodule update --init
 ```
 
-If you are building for Mac Catalyst, please cherry-pick the ANGLE compatibility commit
-```
-cd Celestia
-git cherry-pick origin/angle
-```
-
 ### Install dependencies
 ```
 brew install gettext
