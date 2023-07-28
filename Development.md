@@ -148,7 +148,7 @@ git cherry-pick origin/angle-main
 
 ### Install dependencies
 ```
-vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext lua fmt libepoxy eigen3 freetype cspice
+vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext lua fmt libepoxy eigen3 freetype cspice meshoptimizer
 ```
 TRIPLET can be x86-uwp, x64-uwp, arm-uwp, or arm64-uwp.
 
