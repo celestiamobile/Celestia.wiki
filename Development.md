@@ -11,10 +11,41 @@ Clone the following repos with git in the same folder.
 3. https://github.com/celestiamobile/AndroidCelestia (Android frontend code)
 4. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
-Fetch submodules in AndroidCelestia
+### Download pre-built libraries
+Download built artifacts for third-party libraries from https://dev.azure.com/CelestiaProject/Celestia/_build?definitionId=7 and extract to `AndroidCelestia/Celestia/src/main/cpp/dependency/android` so that the path has this structure:
 ```
-cd AndroidCelestia
-git submodule update --init
+├── include
+│   ├── angle
+│   ├── breakpad
+│   ├── cspice
+│   ├── eigen3
+│   ├── fmt
+│   ├── freetype
+│   ├── gettext
+│   ├── icu
+│   ├── jpeg
+│   ├── json
+│   ├── libepoxy
+│   ├── libpng
+│   ├── lua
+│   └── meshoptimizer
+└── libs
+    ├── arm64-v8a
+    ├── armeabi-v7a
+    └── x86_64
+```
+
+Copy the dependencies for breakpad to `AndroidCelestia/app/src/main/cpp/crash` so that the path has this structure:
+
+```
+├── CMakeLists.txt
+├── CrashHandler.cpp
+├── include
+│   └── breakpad
+└── libs
+    ├── arm64-v8a
+    ├── armeabi-v7a
+    └── x86_64
 ```
 
 ### Install dependencies (If you are building on a Mac)
@@ -35,10 +66,35 @@ Clone the following repos with git in the same folder.
 4. https://github.com/celestiamobile/MobileCelestia (iOS/Mac Catalyst frontend code)
 5. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
-Fetch submodules in CelestiaCore
+### Download pre-built libraries
+Download built artifacts for third-party libraries from https://dev.azure.com/CelestiaProject/Celestia/_build?definitionId=7 and extract to `libs/dependency/$YOUR_PLATFORM` (`$YOUR_PLATFORM` could be catalyst/ios/iossim) so that the path has this structure:
 ```
-cd CelestiaCore
-git submodule update --init
+├── include
+│   ├── angle
+│   ├── cspice
+│   ├── eigen3
+│   ├── fmt
+│   ├── freetype
+│   ├── gettext
+│   ├── icu
+│   ├── jpeg
+│   ├── libepoxy
+│   ├── libpng
+│   ├── lua
+│   └── meshoptimizer
+└── libs
+    ├── cspice.a
+    ├── libGL.a
+    ├── libfmt.a
+    ├── libfreetype.a
+    ├── libicudata.a
+    ├── libicui18n.a
+    ├── libicuuc.a
+    ├── libintl.a
+    ├── libjpeg.a
+    ├── liblua.a
+    ├── libmeshoptimizer.a
+    └── libpng16.a
 ```
 
 ### Install dependencies
