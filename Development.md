@@ -143,7 +143,7 @@ Clone the following repos with git in the same folder.
 Cherry-pick the ANGLE compatibility commit
 ```
 cd Celestia
-git cherry-pick origin/angle
+git cherry-pick origin/angle-main
 ```
 
 ### Install dependencies
