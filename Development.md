@@ -48,9 +48,19 @@ Copy the dependencies for breakpad to `AndroidCelestia/app/src/main/cpp/crash` s
     └── x86_64
 ```
 
-### Install dependencies (If you are building on a Mac)
+### Install dependencies
+Building on macOS:
 ```
-brew install gettext
+brew install gettext gperf
+```
+Building on Linux, please use the package manager that comes with your system.
+
+### Prepare sources
+
+Run these commands from the parent directory of the cloned repositories to ensure source files are generated properly.
+
+```
+sh AndroidCelestia/app/run_gperf.sh Celestia
 ```
 
 ### Compile and run
@@ -134,15 +144,7 @@ git submodule update --init
 
 ### Install dependencies
 ```
-brew install gettext gperf
-```
-
-### Prepare sources
-
-Run these commands from the parent directory of the cloned repositories to ensure source files are generated properly.
-
-```
-sh AndroidCelestia/app/run_gperf.sh Celestia
+brew install gettext
 ```
 
 ### Compile and run
