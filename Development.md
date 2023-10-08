@@ -97,9 +97,18 @@ Download built artifacts for third-party libraries from https://dev.azure.com/Ce
     └── libpng16.a
 ```
 
+
 ### Install dependencies
 ```
-brew install gettext
+brew install gettext gperf
+```
+
+### Prepare sources
+
+Run these commands from the parent directory of the cloned repositories to ensure source files are generated properly.
+
+```
+sh CelestiaCore/run_gperf.sh Celestia
 ```
 
 ### Compile and run
@@ -125,7 +134,15 @@ git submodule update --init
 
 ### Install dependencies
 ```
-brew install gettext
+brew install gettext gperf
+```
+
+### Prepare sources
+
+Run these commands from the parent directory of the cloned repositories to ensure source files are generated properly.
+
+```
+sh AndroidCelestia/app/run_gperf.sh Celestia
 ```
 
 ### Compile and run
@@ -152,13 +169,14 @@ vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext lua fmt l
 ```
 TRIPLET can be x86-uwp, x64-uwp, arm-uwp, or arm64-uwp.
 
-### Prepare resources
+### Prepare sources and resources
 
-Run these commands from the parent directory of the cloned repositories to ensure resources are generated properly.
+Run these commands from the parent directory of the cloned repositories to ensure source files and resources are generated properly.
 
 ```
-call CelestiaUWP\CelestiaUWP\copy_general_data.bat %cd%\CelestiaUWP\CelestiaUWP\ %cd%\CelestiaUWP\CelestiaUWP\Resources
-call CelestiaUWP\CelestiaUWP\convert_po.bat %cd%\CelestiaUWP\CelestiaUWP\ %cd%\CelestiaUWP\CelestiaUWP\Resources
+call CelestiaUWP\CelestiaUWP\copy_general_data.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaUWP\Resources
+call CelestiaUWP\CelestiaUWP\convert_po.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaUWP\Resources
+call CelestiaUWP\CelestiaUWP\run_gperf.bat %cd%\CelestiaUWP
 ```
 
 ### Compile and run
