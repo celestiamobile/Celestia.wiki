@@ -16,7 +16,7 @@ Download built artifacts for third-party libraries from https://dev.azure.com/Ce
 ```
 ├── include
 │   ├── angle
-│   ├── breakpad
+│   ├── boost
 │   ├── cspice
 │   ├── eigen3
 │   ├── fmt
@@ -27,7 +27,8 @@ Download built artifacts for third-party libraries from https://dev.azure.com/Ce
 │   ├── json
 │   ├── libepoxy
 │   ├── libpng
-│   ├── lua
+│   ├── libzip
+│   ├── luajit
 │   └── meshoptimizer
 └── libs
     ├── arm64-v8a
@@ -81,6 +82,7 @@ Download built artifacts for third-party libraries from https://dev.azure.com/Ce
 ```
 ├── include
 │   ├── angle
+│   ├── boost
 │   ├── cspice
 │   ├── eigen3
 │   ├── fmt
@@ -90,7 +92,8 @@ Download built artifacts for third-party libraries from https://dev.azure.com/Ce
 │   ├── jpeg
 │   ├── libepoxy
 │   ├── libpng
-│   ├── lua
+│   ├── libzip
+│   ├── luajit
 │   └── meshoptimizer
 └── libs
     ├── cspice.a
@@ -167,19 +170,19 @@ git cherry-pick origin/angle-main
 
 ### Install dependencies
 ```
-vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext lua fmt libepoxy eigen3 freetype cspice meshoptimizer
+vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext luajit fmt angle eigen3 freetype[core] cspice libzip[core] meshoptimizer miniaudio boost-container boost-smart-ptr sentry-native
 ```
-TRIPLET can be x86-uwp, x64-uwp, arm-uwp, or arm64-uwp.
+TRIPLET can be x86-windows, x64-windows, arm-windows, or arm64-windows.
 
 ### Prepare sources and resources
 
 Run these commands from the parent directory of the cloned repositories to ensure source files and resources are generated properly.
 
 ```
-call CelestiaUWP\CelestiaUWP\copy_general_data.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaUWP\Resources
-call CelestiaUWP\CelestiaUWP\convert_po.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaUWP\Resources
-call CelestiaUWP\CelestiaUWP\run_gperf.bat %cd%\CelestiaUWP
+call CelestiaUWP\CelestiaWinUI\copy_general_data.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaWinUI\Resources
+call CelestiaUWP\CelestiaWinUI\convert_po.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaWinUI\Resources
+call CelestiaUWP\CelestiaWinUI\run_gperf.bat %cd%\CelestiaUWP
 ```
 
 ### Compile and run
-Open CelestiaUWP.sln in CelestiaUWP folder with Visual Studio and run it as you would for any other UWP applications.
+Open CelestiaUWP.sln in CelestiaUWP folder with Visual Studio and run it as you would for any other WinUI applications.
