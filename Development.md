@@ -36,19 +36,6 @@ Download built artifacts for third-party libraries from https://dev.azure.com/Ce
     └── x86_64
 ```
 
-Copy the dependencies for breakpad to `AndroidCelestia/app/src/main/cpp/crash` so that the path has this structure:
-
-```
-├── CMakeLists.txt
-├── CrashHandler.cpp
-├── include
-│   └── breakpad
-└── libs
-    ├── arm64-v8a
-    ├── armeabi-v7a
-    └── x86_64
-```
-
 ### Install dependencies
 Building on macOS:
 ```
