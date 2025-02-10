@@ -169,9 +169,13 @@ git cherry-pick origin/angle-main
 ```
 
 ### Install dependencies
+
+You need to VCPKG from https://github.com/celestiamobile/vcpkg with branch angle-winui to install correct dependencies.
+
 ```
 vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext luajit fmt angle eigen3 freetype[core] cspice libzip[core] meshoptimizer miniaudio boost-container boost-smart-ptr sentry-native
 ```
+
 TRIPLET can be x86-windows, x64-windows, arm-windows, or arm64-windows.
 
 ### Prepare sources and resources
