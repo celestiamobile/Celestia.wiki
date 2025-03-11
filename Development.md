@@ -80,7 +80,7 @@ Download built artifacts for third-party libraries from https://dev.azure.com/Ce
 ├── libpng.xcframework
 ├── libzip.xcframework
 ├── luajit.xcframework
-├── meshoptimizer.xcframework
+└── meshoptimizer.xcframework
 ```
 
 
