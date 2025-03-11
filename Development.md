@@ -65,7 +65,7 @@ Clone the following repos with git in the same folder.
 5. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
 ### Download pre-built libraries
-Download built artifacts for third-party libraries from https://dev.azure.com/CelestiaProject/Celestia/_build?definitionId=7 and extract to `libs/dependency` so that the path has this structure:
+Download built artifacts for third-party libraries from https://dev.azure.com/CelestiaProject/Celestia/_build?definitionId=7 and extract to `libs/dependency` under CelestiaCore repo so that the path has this structure:
 ```
 ├── angle.xcframework
 ├── boost.xcframework
