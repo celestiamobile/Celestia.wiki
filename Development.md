@@ -65,36 +65,22 @@ Clone the following repos with git in the same folder.
 5. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
 ### Download pre-built libraries
-Download built artifacts for third-party libraries from https://dev.azure.com/CelestiaProject/Celestia/_build?definitionId=7 and extract to `libs/dependency/$YOUR_PLATFORM` (`$YOUR_PLATFORM` could be catalyst/ios/iossim) so that the path has this structure:
+Download built artifacts for third-party libraries from https://dev.azure.com/CelestiaProject/Celestia/_build?definitionId=7 and extract to `libs/dependency` so that the path has this structure:
 ```
-├── include
-│   ├── angle
-│   ├── boost
-│   ├── cspice
-│   ├── eigen3
-│   ├── fmt
-│   ├── freetype
-│   ├── gettext
-│   ├── icu
-│   ├── jpeg
-│   ├── libepoxy
-│   ├── libpng
-│   ├── libzip
-│   ├── luajit
-│   └── meshoptimizer
-└── libs
-    ├── cspice.a
-    ├── libGL.a
-    ├── libfmt.a
-    ├── libfreetype.a
-    ├── libicudata.a
-    ├── libicui18n.a
-    ├── libicuuc.a
-    ├── libintl.a
-    ├── libjpeg.a
-    ├── liblua.a
-    ├── libmeshoptimizer.a
-    └── libpng16.a
+├── angle.xcframework
+├── boost.xcframework
+├── cspice.xcframework
+├── eigen3.xcframework
+├── fmt.xcframework
+├── freetype.xcframework
+├── libintl.xcframework
+├── icu.xcframework
+├── jpeg.xcframework
+├── libepoxy.xcframework
+├── libpng.xcframework
+├── libzip.xcframework
+├── luajit.xcframework
+├── meshoptimizer.xcframework
 ```
 
 
