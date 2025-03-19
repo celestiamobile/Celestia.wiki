@@ -156,9 +156,9 @@ TRIPLET can be x86-windows, x64-windows, arm-windows, or arm64-windows.
 Run these commands from the parent directory of the cloned repositories to ensure source files and resources are generated properly.
 
 ```
-call CelestiaUWP\CelestiaWinUI\copy_general_data.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaWinUI\Resources
-call CelestiaUWP\CelestiaWinUI\convert_po.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaWinUI\Resources
-call CelestiaUWP\CelestiaWinUI\run_gperf.bat %cd%\CelestiaUWP
+call CelestiaUWP\scripts\copy_general_data.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaWinUI\Resources
+call CelestiaUWP\scripts\convert_po.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaWinUI\Resources
+call CelestiaUWP\scripts\run_gperf.bat %cd%\CelestiaUWP
 ```
 
 ### Compile and run
