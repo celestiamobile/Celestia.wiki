@@ -49,6 +49,7 @@ Run these commands from the parent directory of the cloned repositories to ensur
 
 ```
 sh AndroidCelestia/app/run_gperf.sh Celestia
+sh CelestiaCore/downsize_textures.sh
 ```
 
 ### Compile and run
@@ -95,6 +96,7 @@ Run these commands from the parent directory of the cloned repositories to ensur
 
 ```
 sh CelestiaCore/run_gperf.sh Celestia
+sh CelestiaCore/downsize_textures.sh
 ```
 
 ### Compile and run
@@ -159,6 +161,7 @@ Run these commands from the parent directory of the cloned repositories to ensur
 call CelestiaUWP\scripts\copy_general_data.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaWinUI\Resources
 call CelestiaUWP\scripts\convert_po.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\CelestiaWinUI\Resources
 call CelestiaUWP\scripts\run_gperf.bat %cd%\CelestiaUWP
+call CelestiaUWP\scripts\downsize_textures.bat %cd%\CelestiaUWP
 ```
 
 ### Compile and run
