@@ -145,13 +145,13 @@ git cherry-pick origin/angle-main
 
 ### Install dependencies
 
-You need to use VCPKG from https://github.com/celestiamobile/vcpkg with branch angle-winui to install correct dependencies.
+You need to use VCPKG from https://github.com/celestiamobile/vcpkg with branch celestia to install correct dependencies.
 
 ```
-vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext luajit fmt angle eigen3 freetype[core] cspice libzip[core] meshoptimizer miniaudio boost-container boost-smart-ptr sentry-native
+vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext luajit fmt eigen3 freetype[core] cspice libzip[core] meshoptimizer miniaudio boost-container boost-smart-ptr sentry-native
 ```
 
-TRIPLET can be x86-windows, x64-windows, arm-windows, or arm64-windows.
+TRIPLET can be either x64-windows or or arm64-windows.
 
 ### Prepare sources and resources
 
@@ -163,6 +163,9 @@ call CelestiaUWP\scripts\convert_po.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\Celest
 call CelestiaUWP\scripts\run_gperf.bat %cd%\CelestiaUWP
 call CelestiaUWP\scripts\downsize_textures.bat %cd%\CelestiaUWP
 ```
+
+### Add NuGet Package Source
+In Visual Studio, Tools, Options, NuGet Package Manager, Package Sources, add a source with name `celestia-dependencies` and source `https://pkgs.dev.azure.com/CelestiaProject/Celestia/_packaging/celestia-dependencies/nuget/v3/index.json`.
 
 ### Compile and run
 Open CelestiaUWP.sln in CelestiaUWP folder with Visual Studio and run it as you would for any other WinUI applications.
