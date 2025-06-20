@@ -137,10 +137,10 @@ Clone the following repos with git in the same folder.
 3. https://github.com/celestiamobile/CelestiaUWP (Windows frontend code)
 4. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
-Cherry-pick the ANGLE compatibility commit
+### Apply ANGLE patch
 ```
 cd Celestia
-git cherry-pick origin/angle-main
+git apply ../CelestiaUWP/patches/angle/celestia.patch
 ```
 
 ### Install dependencies
@@ -164,7 +164,7 @@ call CelestiaUWP\scripts\run_gperf.bat %cd%\CelestiaUWP
 call CelestiaUWP\scripts\downsize_textures.bat %cd%\CelestiaUWP
 ```
 
-### Add NuGet Package Source
+### Add NuGet package source
 In Visual Studio, Tools, Options, NuGet Package Manager, Package Sources, add a source with name `celestia-dependencies` and source `https://pkgs.dev.azure.com/CelestiaProject/Celestia/_packaging/celestia-dependencies/nuget/v3/index.json`.
 
 ### Compile and run
