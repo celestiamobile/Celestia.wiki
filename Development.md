@@ -53,7 +53,7 @@ sh CelestiaCore/downsize_textures.sh
 ```
 
 ### Compile and run
-Open AndroidCelestia folder in Android Studio, choose `unofficial` flavor and run it as you would for any other Android applications.
+Open AndroidCelestia folder in Android Studio, choose `unofficial` flavor, and run it as you would for any other Android applications.
 
 ## iOS / Mac Catalyst
 
