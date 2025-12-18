@@ -12,7 +12,7 @@ Clone the following repos with git in the same folder.
 4. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
 ### Download pre-built libraries
-Download built artifacts for third-party libraries from https://github.com/celestiamobile/apple-android-dependencies/releases (with file name `android-dependencies.tar.gz`) and extract to `AndroidCelestia/Celestia/src/main/cpp/dependency/android` so that the path has this structure:
+Download built artifacts for third-party libraries from https://github.com/celestiamobile/apple-android-dependencies/releases (with file name `android-dependencies.tar.gz`) and extract to `AndroidCelestia/dependency/android` so that the path has this structure:
 ```
 ├── include
 │   ├── angle
