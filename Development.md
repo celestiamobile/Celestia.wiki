@@ -137,11 +137,9 @@ Clone the following repos with git in the same folder.
 3. https://github.com/celestiamobile/CelestiaUWP (Windows frontend code)
 4. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
-### Apply ANGLE patch
-```
-cd Celestia
-git apply ../CelestiaUWP/patches/angle/celestia.patch
-```
+### Install ANGLE dependencies
+
+Download pre-built ANGLE releases from https://github.com/celestiamobile/angle-windows/releases and install it to CelestiaUWP/packages.
 
 ### Install dependencies
 
@@ -163,9 +161,6 @@ call CelestiaUWP\scripts\convert_po.bat %cd%\CelestiaUWP %cd%\CelestiaUWP\Celest
 call CelestiaUWP\scripts\run_gperf.bat %cd%\CelestiaUWP
 call CelestiaUWP\scripts\downsize_textures.bat %cd%\CelestiaUWP
 ```
-
-### Add NuGet package source
-In Visual Studio, Tools, Options, NuGet Package Manager, Package Sources, add a source with name `celestia-dependencies` and source `https://pkgs.dev.azure.com/CelestiaProject/Celestia/_packaging/celestia-dependencies/nuget/v3/index.json`.
 
 ### Compile and run
 Open CelestiaUWP.sln in CelestiaUWP folder with Visual Studio and run it as you would for any other WinUI applications.
