@@ -19,6 +19,7 @@ Download built artifacts for third-party libraries from https://github.com/celes
 │   ├── boost
 │   ├── cspice
 │   ├── eigen3
+│   ├── ffmpeg
 │   ├── fmt
 │   ├── freetype
 │   ├── gettext
@@ -72,6 +73,7 @@ Download built artifacts for third-party libraries from https://github.com/celes
 ├── boost.xcframework
 ├── cspice.xcframework
 ├── eigen3.xcframework
+├── ffmpeg.xcframework
 ├── fmt.xcframework
 ├── freetype.xcframework
 ├── libintl.xcframework
@@ -146,7 +148,7 @@ Download pre-built ANGLE releases from https://github.com/celestiamobile/angle-w
 You need to use VCPKG from https://github.com/celestiamobile/vcpkg with branch celestia to install correct dependencies.
 
 ```
-vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext luajit fmt eigen3 freetype[core] cspice libzip[core] meshoptimizer miniaudio boost-container boost-smart-ptr sentry-native
+vcpkg --triplet=TRIPLET install --recurse libpng libjpeg-turbo gettext luajit fmt eigen3 freetype[core] cspice libzip[core] meshoptimizer miniaudio boost-container boost-smart-ptr ffmpeg[core,avcodec,avformat,gpl,swscale,x264] sentry-native
 ```
 
 TRIPLET can be either x64-windows or or arm64-windows.
