@@ -40,7 +40,7 @@ Download built artifacts for third-party libraries from https://github.com/celes
 ### Install dependencies
 Building on macOS:
 ```
-brew install gettext gperf
+brew install gettext gperf imagemagick
 ```
 Building on Linux, please use the package manager that comes with your system.
 
@@ -49,8 +49,8 @@ Building on Linux, please use the package manager that comes with your system.
 Run these commands from the parent directory of the cloned repositories to ensure source files are generated properly.
 
 ```
-sh AndroidCelestia/app/run_gperf.sh Celestia
-sh CelestiaCore/downsize_textures.sh
+sh AndroidCelestia/app/run_gperf.sh "$PWD/Celestia"
+sh AndroidCelestia/app/downsize_textures.sh
 ```
 
 ### Compile and run
@@ -61,35 +61,37 @@ Open AndroidCelestia folder in Android Studio, choose `unofficial` flavor, and r
 ### Fetch code
 Clone the following repos with git in the same folder.
 1. https://github.com/celestiamobile/Celestia (Official Celestia repository with additional localization)
-2. https://github.com/celestiamobile/CelestiaCore (Celestia shim framework for iOS/macOS)
-3. https://github.com/CelestiaProject/CelestiaContent (Data)
-4. https://github.com/celestiamobile/MobileCelestia (iOS/Mac Catalyst frontend code)
-5. https://github.com/celestiamobile/CelestiaLocalization (Localization)
+2. https://github.com/CelestiaProject/CelestiaContent (Data)
+3. https://github.com/celestiamobile/MobileCelestia (iOS/Mac Catalyst frontend code)
+4. https://github.com/celestiamobile/CelestiaLocalization (Localization)
 
 ### Download pre-built libraries
-Download built artifacts for third-party libraries from https://github.com/celestiamobile/apple-android-dependencies/releases (with file name `apple-dependencies.tar.gz`) and extract to `libs/dependency` under CelestiaCore repo so that the path has this structure:
+Download built artifacts for third-party libraries from https://github.com/celestiamobile/apple-android-dependencies/releases (with file name `apple-dependencies.tar.gz`) and extract to `MobileCelestia/libs/dependency` so that the path has this structure:
 ```
-├── angle.xcframework
 ├── boost.xcframework
 ├── cspice.xcframework
 ├── eigen3.xcframework
+├── fast_float.xcframework
 ├── ffmpeg.xcframework
 ├── fmt.xcframework
 ├── freetype.xcframework
-├── libintl.xcframework
 ├── icu.xcframework
 ├── jpeg.xcframework
 ├── libepoxy.xcframework
+├── libepoxy_angle.xcframework
+├── libintl.xcframework
 ├── libpng.xcframework
 ├── libzip.xcframework
 ├── luajit.xcframework
-└── meshoptimizer.xcframework
+├── meshoptimizer.xcframework
+├── miniaudio.xcframework
+└── x264.xcframework
 ```
 
 
 ### Install dependencies
 ```
-brew install gettext gperf
+brew install gettext gperf imagemagick
 ```
 
 ### Prepare sources
@@ -97,12 +99,12 @@ brew install gettext gperf
 Run these commands from the parent directory of the cloned repositories to ensure source files are generated properly.
 
 ```
-sh CelestiaCore/run_gperf.sh Celestia
-sh CelestiaCore/downsize_textures.sh
+sh MobileCelestia/scripts/run_gperf.sh "$PWD/Celestia"
+sh MobileCelestia/scripts/downsize_textures.sh
 ```
 
 ### Compile and run
-Open MobileCelestia.xcworkspace in MobileCelestia folder with Xcode and run it as you would for any other iOS/Mac Catalyst applications.
+Open MobileCelestia.xcodeproj in MobileCelestia folder with Xcode and run it as you would for any other iOS/Mac Catalyst applications.
 
 ## macOS
 
